@@ -1,0 +1,20 @@
+{
+  "skill": "xianling-video-director",
+  "test_cases": [
+    {
+      "name": "new_episode_start",
+      "input": "开始新的一集《显灵》剧本，需要分镜和提示词",
+      "assertions": ["读取系列启动模板", "要求角色锁定", "输出分镜与提示词结构"]
+    },
+    {
+      "name": "adult_segment_prompt",
+      "input": "为后入式成人段生成30秒提示词",
+      "assertions": ["调用成人动作模板", "包含动作连续与结束状态", "角色连续性约束"]
+    },
+    {
+      "name": "series_structure",
+      "input": "按《显灵》结构写一集大纲的分镜",
+      "assertions": ["包含前10秒钩子", "约2分钟成人段", "反转与结尾钩子"]
+    }
+  ]
+}

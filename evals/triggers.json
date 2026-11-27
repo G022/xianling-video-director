@@ -1,0 +1,21 @@
+{
+  "skill": "xianling-video-director",
+  "test_cases": [
+    {
+      "input": "开始新的《显灵》剧本分镜",
+      "should_trigger": true
+    },
+    {
+      "input": "生成成人动作提示词",
+      "should_trigger": true
+    },
+    {
+      "input": "按系列结构做短剧提示词",
+      "should_trigger": true
+    },
+    {
+      "input": "普通产品广告视频",
+      "should_trigger": false
+    }
+  ]
+}
